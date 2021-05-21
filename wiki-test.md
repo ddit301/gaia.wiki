@@ -1,3 +1,3 @@
 Welcome to the gaia wiki!
 
-edit test
+edit test 2
